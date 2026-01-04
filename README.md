@@ -1,16 +1,52 @@
-# assginment5
+# Flutter Login & SignUp Assignment
 
-A new Flutter project.
+This project is a Flutter application that demonstrates a professional RTL UI design for login and signup forms.
 
-## Getting Started
+## 📱 App Overview
 
-This project is a starting point for a Flutter application.
+The application contains:
 
-A few resources to get you started if this is your first Flutter project:
+- **Login Screen** with:
+  - Username and password fields
+  - Remember Me checkbox
+  - Welcome message when Remember Me is enabled
+- **SignUp Screen** with:
+  - Name, email, password, and confirm password fields
+  - Form validation for all inputs
+- Full **RTL support** for Arabic language
+- Professional **Card-based layout** with App Logo at the top
+- Success and error messages displayed **directly on the page**
+- Clean and responsive UI for different screen sizes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The UI follows **Flutter best practices** and provides a user-friendly experience.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🖼️ App Output
+
+Below are screenshots of the application:
+
+### SignUp Screen
+<p align="center">
+  <img src="screenshots/sginup.png" width="45%" />
+</p>
+
+### Login Screen
+<p align="center">
+  <img src="screenshots/login.png" width="45%" />
+</p>
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+- Custom Widgets for Cards and App Logo
+- RTL support for Arabic
+- Form Validation Utilities
+
+## 🚀 How to Run the Project
+
+```bash
+git clone https://github.com/MostafaTonin/assginment5.git
+cd assginment5
+flutter pub get
+flutter run
